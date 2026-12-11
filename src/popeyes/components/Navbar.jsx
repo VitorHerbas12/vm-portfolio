@@ -53,7 +53,7 @@ export default function Navbar() {
         </svg>
 
         <div>
-          <div className="pop-logo-text">POPEYES<span style={{ color: '#F15A24' }}>®</span></div>
+          <div className="pop-logo-text">POPEYES</div>
           <div className="pop-logo-badge">BRASIL · 1972</div>
         </div>
       </a>

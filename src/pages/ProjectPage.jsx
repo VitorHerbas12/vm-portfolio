@@ -1,10 +1,19 @@
+import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { linkAttrs } from '../lib/linkAttrs';
 import { projects } from '../data/projects';
 import ProjectMockup from '../components/ui/ProjectMockup';
 
 export default function ProjectPage() {
   const { slug } = useParams();
   const p = projects.find(x => x.slug === slug);
+
+  // Título da aba acompanha o projeto aberto
+  useEffect(() => {
+    const anterior = document.title;
+    document.title = p ? `${p.title} · Portfólio Vitor Herbas` : 'Projeto não encontrado · Portfólio Vitor Herbas';
+    return () => { document.title = anterior; };
+  }, [p]);
 
   if (!p) {
     return (
@@ -45,8 +54,7 @@ export default function ProjectPage() {
         <div className="project-header-right">
           <a
             href={p.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...linkAttrs(p.liveUrl)}
             className="header-live-btn"
           >
             Abrir projeto ↗
@@ -73,8 +81,7 @@ export default function ProjectPage() {
           <div className="project-cta-row">
             <a
               href={p.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...linkAttrs(p.liveUrl)}
               className="button primary"
             >
               Abrir {p.title} ↗
@@ -96,8 +103,7 @@ export default function ProjectPage() {
         <div className="project-detail-preview">
           <a
             href={p.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...linkAttrs(p.liveUrl)}
             className="preview-frame-link"
             title="Clique para abrir o projeto"
           >

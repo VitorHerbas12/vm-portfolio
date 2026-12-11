@@ -19,7 +19,7 @@ import './styles/popeyes.css';
 gsap.registerPlugin(ScrollTrigger);
 
 /**
- * POPEYES® BRASIL — EXPERIÊNCIA CINEMATOGRÁFICA & EDITORIAL
+ * CONCEITO PESSOAL (NÃO OFICIAL) INSPIRADO NA POPEYES
  * 
  * Arquitetura de experiência fluida, sem cortes bruscos entre seções.
  * Movimento controlado por scroll timeline, 80% calma, 20% surpresa.

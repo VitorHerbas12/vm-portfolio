@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { linkAttrs } from '../lib/linkAttrs';
 import { motion } from 'framer-motion';
 import ProjectMockup from './ui/ProjectMockup';
 
@@ -13,8 +14,7 @@ export default function ProjectCard({ project, index }) {
     >
       <a
         href={project.liveUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+        {...linkAttrs(project.liveUrl)}
         className="project-preview-wrap"
         title={`Abrir ${project.title}`}
       >
@@ -38,8 +38,7 @@ export default function ProjectCard({ project, index }) {
       <div className="project-card-footer-links">
         <a
           href={project.liveUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...linkAttrs(project.liveUrl)}
           className="project-link-primary"
         >
           Ver projeto <span className="arrow">↗</span>

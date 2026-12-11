@@ -1,5 +1,5 @@
 /**
- * POPEYES® BRASIL — Conteúdo Institucional & Editorial
+ * Conceito pessoal (não oficial) inspirado na Popeyes — conteúdo editorial
  * 
  * Princípios editoriais:
  * - Textos curtos, diretos e humanos.
@@ -9,24 +9,24 @@
  */
 
 export const POPEYES_BRAND = {
-  name: 'POPEYES®',
+  name: 'POPEYES',
   subname: 'LOUISIANA KITCHEN',
   founded: '1972',
   origin: 'New Orleans, Louisiana',
   brazilArrival: '2018',
-  operatorBrazil: 'ZAMP®',
+  operatorBrazil: 'ZAMP',
   tagline: 'Sabor autêntico de Louisiana. Sem atalhos.',
   shortStatement: 'O tempo como tempero.',
   stats: [
     { label: 'Marinada', value: '12h' },
     { label: 'Origem', value: '1972' },
     { label: 'Preparo', value: 'Manual' },
-    { label: 'Operação', value: 'ZAMP®' },
+    { label: 'Operação', value: 'ZAMP' },
   ],
 };
 
 export const HERO_CONTENT = {
-  kicker: 'POPEYES® BRASIL — DESDE 1972',
+  kicker: 'CONCEITO PESSOAL — NÃO OFICIAL',
   title: 'LOUISIANA',
   highlightWord: 'CRUNCH.',
   statement: '12 horas de marinada lenta. Empanado à mão em cada restaurante.',
@@ -89,9 +89,9 @@ export const HISTORY_TIMELINE = [
   },
   {
     year: 'HOJE',
-    city: 'GESTÃO ZAMP®',
+    city: 'GESTÃO ZAMP',
     title: 'PADRÃO E ESCALA',
-    desc: 'Operado no país pela ZAMP®, o Popeyes Brasil segue com expansão consistente mantendo rigorosamente a receita e a qualidade que definem a marca desde 1972.',
+    desc: 'Operado no país pela ZAMP, o Popeyes Brasil segue com expansão consistente mantendo rigorosamente a receita e a qualidade que definem a marca desde 1972.',
     image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=85',
     tag: 'OPERAÇÃO',
     bgTone: '#141210',
@@ -130,12 +130,12 @@ export const ZAMP_CONTENT = {
   kicker: 'ESTRUTURA & PARCERIA',
   headline: 'POPEYES × ZAMP',
   subheadline: 'Operação nacional com padrão internacional.',
-  body: 'A ZAMP® é a empresa que opera a marca Popeyes no Brasil. Esta seção do conceito estuda como apresentar essa parceria de forma editorial, com tipografia cruzando a fotografia.',
+  body: 'A ZAMP é a empresa que opera a marca Popeyes no Brasil. Esta seção do conceito estuda como apresentar essa parceria de forma editorial, com tipografia cruzando a fotografia.',
   corporateQuote: 'Paciência na marinada, cuidado no empanamento.',
   image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85',
   stats: [
     { label: 'Presença', value: 'Brasil' },
-    { label: 'Operação', value: 'ZAMP®' },
+    { label: 'Operação', value: 'ZAMP' },
   ],
 };
 
@@ -148,7 +148,7 @@ export const FINAL_CONTENT = {
 };
 
 export const FOOTER_CONTENT = {
-  brand: 'POPEYES®',
+  brand: 'POPEYES',
   legal: 'Popeyes® é marca registrada de seus respectivos titulares. Imagens ilustrativas.',
   disclaimer: 'Conceito pessoal de estudo de Vitor Herbas. Não é o site oficial da Popeyes Brasil e não tem vínculo com a marca.',
   nav: [

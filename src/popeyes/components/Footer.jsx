@@ -45,7 +45,7 @@ export default function Footer() {
               color: 'var(--pop-cream)',
               letterSpacing: '0.02em',
             }}>
-              POPEYES<span style={{ color: 'var(--pop-orange)' }}>®</span>
+              POPEYES
             </div>
             <div style={{
               fontFamily: 'var(--pop-font-mono)',
