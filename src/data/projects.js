@@ -9,10 +9,10 @@ export const projects = [
     repoUrl: 'https://github.com/VitorHerbas12/Convite_Jovens_Aprendizes'
   },
   {
-    slug: 'vm-intelligence',
-    title: 'VM Intelligence',
+    slug: 'pulso',
+    title: 'Pulso · Dashboard pessoal',
     category: 'Dashboard & Automação de Dados',
-    description: 'Dashboard pessoal de finanças, estudos e metas. Um script em Python, executado pelo GitHub Actions, lê uma planilha privada do Google Sheets e publica só indicadores agregados, sem expor dados sensíveis nem credenciais.',
+    description: 'Painel de finanças, metas, estudos e tarefas, com gráficos e tema claro e escuro. Os dados vêm de uma planilha privada do Google Sheets, lida por um script em Python no GitHub Actions; a versão pública usa dados de demonstração para não expor nada pessoal.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Python', 'GitHub Actions', 'Google Sheets'],
     liveUrl: 'https://vm-intelligence.vercel.app',
     repoUrl: 'https://github.com/VitorHerbas12/vm-intelligence'

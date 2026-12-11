@@ -32,7 +32,7 @@ export default function ProjectMockup({ slug }) {
     );
   }
 
-  if (slug === 'vm-intelligence') {
+  if (slug === 'pulso') {
     return (
       <div className="mockup-container mockup-dashboard">
         <div className="mockup-topbar">
@@ -41,23 +41,23 @@ export default function ProjectMockup({ slug }) {
             <span className="dot dot-yellow" />
             <span className="dot dot-green" />
           </div>
-          <span className="mockup-title">vm-intelligence // sync</span>
+          <span className="mockup-title">pulso // dashboard pessoal</span>
           <span className="mockup-status-tag">
-            <span className="pulse-circle green" /> GITHUB ACTIONS
+            <span className="pulse-circle green" /> DADOS FICTÍCIOS
           </span>
         </div>
 
         <div className="mockup-body">
           <div className="mockup-kpis">
             <div className="mockup-kpi">
-              <span className="kpi-label">ÁREAS</span>
-              <span className="kpi-val">6 painéis</span>
-              <span className="kpi-trend">FINANÇAS · METAS</span>
+              <span className="kpi-label">SALDO</span>
+              <span className="kpi-val">R$ 4.280</span>
+              <span className="kpi-trend">▲ 8,4%</span>
             </div>
             <div className="mockup-kpi">
-              <span className="kpi-label">FONTE DE DADOS</span>
-              <span className="kpi-val">Sheets</span>
-              <span className="kpi-trend neutral">SÓ AGREGADOS</span>
+              <span className="kpi-label">ESTUDOS</span>
+              <span className="kpi-val">7,5h / 10h</span>
+              <span className="kpi-trend neutral">SEMANA</span>
             </div>
           </div>
 
