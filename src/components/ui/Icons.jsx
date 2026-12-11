@@ -98,10 +98,13 @@ export function BlenderLogo() {
   );
 }
 
-export function ThreeLogo() {
+export function PythonLogo() {
   return (
-    <svg viewBox="0 0 38 42" width="40" height="44">
-      <path fill="#FFFFFF" d="M19 0L0 38.3L19 42L38 38.3L19 0ZM19 4.3L33.7 34.3L19 32.2L19 4.3ZM17.1 4.5L17.1 32.2L2.5 34.3L17.1 4.5ZM19 34.2L32.8 36.2L19 38.9L19 34.2ZM17.1 34.2L17.1 38.9L3.4 36.2L17.1 34.2Z" />
+    <svg viewBox="0 0 40 40" width="42" height="42">
+      {/* metade de cima (azul) */}
+      <path fill="#3776AB" d="M19.6 2c-7.4 0-7 3.2-7 3.2v3.4h7.2v1H9.8S5 9.1 5 16.6s4.2 7.2 4.2 7.2h2.5v-3.5s-.1-4.2 4.1-4.2h7.1s4 .1 4-3.8V5.9S27.5 2 19.6 2zm-4 2.3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z" />
+      {/* metade de baixo (amarela) */}
+      <path fill="#FFD43B" d="M20.4 38c7.4 0 7-3.2 7-3.2v-3.4h-7.2v-1h10s4.8.5 4.8-7s-4.2-7.2-4.2-7.2h-2.5v3.5s.1 4.2-4.1 4.2h-7.1s-4-.1-4 3.8v6.4S12.5 38 20.4 38zm4-2.3a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z" />
     </svg>
   );
 }
@@ -113,8 +116,4 @@ export function ArrowUpRight() {
       <polyline points="7 7 17 7 17 17" />
     </svg>
   );
-}
-
-export default function Placeholder({ children }) {
-  return <>{children}</>;
 }

@@ -1,42 +1,37 @@
 export const projects = [
   {
-    slug: 'popeyes-brasil',
-    title: 'Popeyes® Brasil — Experiência Cinematográfica',
-    category: 'Website Conceitual, Direção de Arte Editorial & WebGL',
-    description: 'Protótipo premium e minimalista para a marca Popeyes Brasil. Inspirado na linguagem de estúdios interativos internacionais (Lusion, Awwwards), integrando composição editorial assimétrica, scroll horizontal pinado, expansão cinematográfica de imagem por scroll e slots arquiteturais para ativos 3D em tempo real.',
-    tech: ['React', 'GSAP ScrollTrigger', 'OGL / WebGL', 'Design Editorial', 'Motion Design'],
-    liveUrl: '/'
+    slug: 'convite-zamp',
+    title: 'Convite · Jovens Aprendizes ZAMP',
+    category: 'Experiência Interativa · Python & Web',
+    description: 'Convite interativo para o Encontro de Jovens Aprendizes da ZAMP. Um astronauta desenhado em ASCII art viaja pelo espaço conforme a página é rolada e monta o card do convite com caracteres voando. Nasceu como protótipo em Python com Pygame e foi portado para JavaScript e Canvas.',
+    tech: ['Python', 'Pygame', 'JavaScript', 'Canvas', 'Vercel'],
+    liveUrl: 'https://convite-zamp.vercel.app',
+    repoUrl: 'https://github.com/VitorHerbas12/Convite_Jovens_Aprendizes'
   },
   {
     slug: 'vm-intelligence',
     title: 'VM Intelligence',
-    category: 'Painel Full-Stack & Pipeline de Dados Automatizado',
-    description: 'Uma plataforma autônoma de controle financeiro e inteligência freelancer. Sincroniza registros dinâmicos diretamente do Google Sheets via ações automatizadas no GitHub, apresentando previsão em tempo real de saúde do negócio e receita em uma interface reativa.',
-    tech: ['React', 'JavaScript (ES6+)', 'Google Sheets API', 'Ações no GitHub', 'Vercel'],
-    liveUrl: 'https://vm-intelligence.vercel.app'
-  },
-  {
-    slug: 'la-marmitaria-fit',
-    title: 'La Marmitaria Fit',
-    category: 'Gastronomia Saudável & E-commerce de Refeições Fit',
-    description: 'Plataforma digital moderna para marmitas fitness e refeições congeladas saudáveis. Conta com catálogo interativo de kits nutricionais (hipertrofia, emagrecimento, low carb), detalhamento de macronutrientes e fluxo direto de conversão para pedidos e checkout.',
-    tech: ['React', 'UI/UX Design', 'Arquitetura CSS', 'Framer Motion', 'Vercel'],
-    liveUrl: 'https://screenshot-exact-match-iota.vercel.app'
+    category: 'Dashboard & Automação de Dados',
+    description: 'Dashboard pessoal de finanças, estudos e metas. Um script em Python, executado pelo GitHub Actions, lê uma planilha privada do Google Sheets e publica só indicadores agregados, sem expor dados sensíveis nem credenciais.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Python', 'GitHub Actions', 'Google Sheets'],
+    liveUrl: 'https://vm-intelligence.vercel.app',
+    repoUrl: 'https://github.com/VitorHerbas12/vm-intelligence'
   },
   {
     slug: 'odontologia',
-    title: 'Odontologia — Dental Experience',
-    category: 'Apresentação Premium de Saúde & Interatividade 3D',
-    description: 'Vitrine clínica de alto padrão projetada para humanizar a odontologia estética. Apresenta narrativa cinematográfica guiada por rolagem, comparações interativas de procedimentos antes e depois, e elementos 3D leves ajustados para alto desempenho.',
-    tech: ['React', 'Three.js / WebGL', 'Framer Motion', 'UI/UX Responsivo', 'Vercel'],
-    liveUrl: 'https://odontologia-tawny.vercel.app'
+    title: 'Odontologia · Site Institucional',
+    category: 'Site Institucional · Saúde',
+    description: 'Site para consultório odontológico com foco em apresentar tratamentos de forma clara e elegante. Tem fundo animado, ilustração do dente em camadas no topo, filtros de tratamentos e galeria de casos, tudo responsivo.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+    liveUrl: 'https://odontologia-tawny.vercel.app',
+    repoUrl: 'https://github.com/VitorHerbas12/Odontologia'
   },
   {
-    slug: 'gueto-burger',
-    title: 'Gueto Burger',
-    category: 'Experiência de Marca & Loja de Alta Conversão',
-    description: 'Página de destino de alta energia construída em torno da gastronomia inspirada no streetwear. Projetado com hierarquia visual ousada, microinterações e chamadas para ações focadas para maximizar o volume de pedidos online e o engajamento social.',
-    tech: ['Front-End', 'Motion Design', 'Otimização de Performance', 'UI/UX', 'Vercel'],
-    liveUrl: 'https://screenshot-exact-ashen.vercel.app'
+    slug: 'popeyes-conceito',
+    title: 'Popeyes · Conceito Editorial',
+    category: 'Conceito Pessoal (não oficial) · Motion & WebGL',
+    description: 'Estudo pessoal de direção de arte para uma marca de restaurante: composição editorial, scroll horizontal controlado pela rolagem, imagem que se expande com o scroll e uma cena 3D leve em WebGL. Não é um site oficial e não tem vínculo com a marca.',
+    tech: ['React', 'GSAP ScrollTrigger', 'OGL / WebGL', 'Motion Design'],
+    liveUrl: '/popeyes'
   }
 ];

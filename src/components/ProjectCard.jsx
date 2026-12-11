@@ -16,12 +16,12 @@ export default function ProjectCard({ project, index }) {
         target="_blank"
         rel="noopener noreferrer"
         className="project-preview-wrap"
-        title={`Acessar ${project.title} ao vivo`}
+        title={`Abrir ${project.title}`}
       >
         <ProjectMockup slug={project.slug} />
         <span className="project-index-badge">0{index + 1}</span>
         <div className="project-preview-hover-tag">
-          <span>Abrir Projeto ao Vivo ↗</span>
+          <span>Abrir projeto ↗</span>
         </div>
       </a>
 
@@ -42,11 +42,22 @@ export default function ProjectCard({ project, index }) {
           rel="noopener noreferrer"
           className="project-link-primary"
         >
-          Acessar Projeto ao Vivo <span className="arrow">↗</span>
+          Ver projeto <span className="arrow">↗</span>
         </a>
 
+        {project.repoUrl && (
+          <a
+            href={project.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-link-subtle"
+          >
+            Código no GitHub ↗
+          </a>
+        )}
+
         <Link to={`/projects/${project.slug}`} className="project-link-subtle">
-          Ver Detalhes →
+          Ver detalhes →
         </Link>
       </div>
     </motion.article>

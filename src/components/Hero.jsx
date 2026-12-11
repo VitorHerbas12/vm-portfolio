@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
 import FlowField from './FlowField';
 import SplitText from './ui/SplitText';
+import { site } from '../data/site';
 
 const formatBrazilTime = () =>
   new Intl.DateTimeFormat('pt-BR', {
@@ -28,7 +28,7 @@ export default function Hero() {
       <div className="hero-copy">
         <div className="hero-status-pill">
           <span className="status-dot-pulse" />
-          <span className="status-pill-text">AVAILABLE FOR SELECT PROJECTS · SÃO PAULO, BR {time}</span>
+          <span className="status-pill-text">{site.role.toUpperCase()} · SÃO PAULO, BR {time}</span>
         </div>
 
         <h1 className="hero-main-title">
@@ -56,16 +56,16 @@ export default function Hero() {
         </h1>
 
         <p className="hero-subtitle">
-          Front-End Engineer & Digital Designer crafting high-fidelity web applications, automated dashboards, and interactive interfaces with uncompromising attention to detail.
+          Desenvolvimento web e automação. Crio sites, dashboards e experiências interativas com HTML, CSS, JavaScript e React, e uso Python para automatizar tarefas e prototipar ideias.
         </p>
 
         <div className="hero-actions">
-          <a className="button primary" href="#projects">Explore Work</a>
-          <a className="button" href="#contact">Get in Touch</a>
+          <a className="button primary" href="#projects">Ver projetos</a>
+          <a className="button" href="#contact">Entrar em contato</a>
         </div>
       </div>
 
-      <div className="portfolio-word">PORTFOLIO</div>
+      <div className="portfolio-word">PORTFÓLIO</div>
     </section>
   );
 }

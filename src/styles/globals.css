@@ -1090,7 +1090,7 @@ a {
   margin: 4px 0 0;
 }
 
-/* Street Mockup (Gueto Burger) */
+/* Miniatura: conceito Popeyes */
 .mockup-street {
   background: linear-gradient(145deg, #1c140e, #290f14);
 }
@@ -1482,7 +1482,7 @@ a {
   margin: 4px 0 0;
 }
 
-/* Street Mockup (Gueto Burger) */
+/* Miniatura: conceito Popeyes */
 .mockup-street {
   background: linear-gradient(145deg, #1c140e, #290f14);
 }
@@ -2164,4 +2164,45 @@ a {
   .header-live-btn {
     display: none;
   }
+}
+
+/* Miniatura: Convite ZAMP (astronauta em ASCII) */
+.mockup-convite {
+  background: radial-gradient(circle at 70% 30%, #1a1f3a 0%, #0a0b14 70%);
+}
+.convite-body {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: calc(100% - 30px);
+}
+.convite-ascii {
+  margin: 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.25;
+  color: #9fd8ff;
+  white-space: pre;
+}
+.convite-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.convite-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: #00f0ff;
+}
+.convite-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+}
+.convite-cta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: #ffbd2e;
 }

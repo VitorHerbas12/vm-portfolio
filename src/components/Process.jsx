@@ -3,7 +3,7 @@ import {process} from '../data/content';
 export default function Process() {
   return (
     <section id="process" className="section">
-      <p className="eyebrow">METHODOLOGY & WORKFLOW</p>
+      <p className="eyebrow">COMO EU TRABALHO</p>
       <div className="process-list">
         {process.map((i,n)=>(
           <div className="process-item" key={i.title}>

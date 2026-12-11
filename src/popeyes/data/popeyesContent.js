@@ -151,8 +151,8 @@ export const FINAL_CONTENT = {
 
 export const FOOTER_CONTENT = {
   brand: 'POPEYES®',
-  legal: '© 2026 Popeyes Louisiana Kitchen, Inc. Todos os direitos reservados. Operado no Brasil por ZAMP® S.A.',
-  disclaimer: 'Protótipo conceitual e editorial desenvolvido para Popeyes Brasil. Direção de arte e interação minimalista.',
+  legal: 'Popeyes® é marca registrada de seus respectivos titulares. Imagens ilustrativas.',
+  disclaimer: 'Conceito pessoal de estudo de Vitor Herbas. Não é o site oficial da Popeyes Brasil e não tem vínculo com a marca.',
   nav: [
     { label: 'História', href: '#historia' },
     { label: 'Novidade', href: '#novidade' },

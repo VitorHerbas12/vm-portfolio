@@ -29,7 +29,7 @@ export default function Navbar() {
       </nav>
       <div className="nav-right">
         <a href="#contact" className="nav-cta" onClick={closeMenu}>
-          Let's Talk
+          Vamos conversar
         </a>
         <button
           type="button"

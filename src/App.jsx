@@ -1,12 +1,12 @@
 import { useEffect } from 'react'
-import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import Home from './pages/Home'
 import ProjectPage from './pages/ProjectPage'
 import NotFound from './pages/NotFound'
 import PopeyesExperience from './popeyes/PopeyesExperience'
 
-// Garante que ao mudar de rota a página sempre role para o topo suavemente
+// Ao mudar de rota, a página sempre volta para o topo
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -15,13 +15,13 @@ function ScrollToTop() {
   return null;
 }
 
-// Ao recarregar a página (F5 / Ctrl+R), volta para a rota base
+// Ao recarregar (F5) dentro da página de um projeto, volta para o início
 function ReloadToHome() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
   useEffect(() => {
     const [nav] = performance.getEntriesByType('navigation');
-    if (nav?.type === 'reload' && pathname !== '/' && pathname !== '/popeyes' && pathname !== '/portfolio') {
+    if (nav?.type === 'reload' && pathname.startsWith('/projects/')) {
       navigate('/', { replace: true });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -35,13 +35,15 @@ export default function App() {
       <ScrollToTop />
       <ReloadToHome />
       <Routes>
-        {/* Rota principal com o protótipo cinematográfico Popeyes Brasil */}
-        <Route path="/" element={<PopeyesExperience />} />
-        <Route path="/popeyes" element={<PopeyesExperience />} />
-        
-        {/* Portfólio de Vitor preservado integralmente */}
-        <Route path="/portfolio" element={<Home />} />
+        {/* Portfólio na página inicial */}
+        <Route path="/" element={<Home />} />
         <Route path="/projects/:slug" element={<ProjectPage />} />
+
+        {/* Conceito pessoal Popeyes, apresentado como um dos projetos */}
+        <Route path="/popeyes" element={<PopeyesExperience />} />
+
+        {/* Endereço antigo do portfólio continua funcionando */}
+        <Route path="/portfolio" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </MotionConfig>

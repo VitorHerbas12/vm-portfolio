@@ -3,10 +3,10 @@ import SplitText from './ui/SplitText';
 export default function Differential() {
   return (
     <section className="statement">
-      <p className="eyebrow">ENGINEERED FOR CLARITY. DESIGNED FOR RETENTION.</p>
+      <p className="eyebrow">CLAREZA PARA QUEM USA. CUIDADO EM CADA DETALHE.</p>
       <h2>
         <SplitText
-          text="DETAILS ARE NOT DECORATION — THEY ARE THE PRODUCT."
+          text="DETALHES NÃO SÃO ENFEITE: SÃO O PRODUTO."
           tag="span"
           effect="flip"
           splitType="words"

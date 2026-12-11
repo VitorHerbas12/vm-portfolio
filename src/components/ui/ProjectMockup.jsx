@@ -1,4 +1,37 @@
+// Miniaturas ilustrativas de cada projeto, feitas só com HTML e CSS
 export default function ProjectMockup({ slug }) {
+  if (slug === 'convite-zamp') {
+    return (
+      <div className="mockup-container mockup-convite">
+        <div className="mockup-topbar">
+          <div className="mockup-dots">
+            <span className="dot" />
+            <span className="dot" />
+            <span className="dot" />
+          </div>
+          <span className="mockup-title">convite.py → convite-zamp.vercel.app</span>
+          <span className="mockup-status-tag">
+            <span className="pulse-circle cyan" /> ASCII ART
+          </span>
+        </div>
+
+        <div className="mockup-body convite-body">
+          <pre className="convite-ascii" aria-hidden="true">{`  .  *   .    +
+    .-"""-.     .
+   / .===. \\  *
+   \\/ 6 6 \\/     .
+   ( \\___/ )  +
+ ___ooo___ooo___`}</pre>
+          <div className="convite-info">
+            <span className="convite-kicker">OLÁ, ZAMPERS!</span>
+            <span className="convite-heading">Conexões que impulsionam</span>
+            <span className="convite-cta">[ INICIAR CONEXÃO ]</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (slug === 'vm-intelligence') {
     return (
       <div className="mockup-container mockup-dashboard">
@@ -8,23 +41,23 @@ export default function ProjectMockup({ slug }) {
             <span className="dot dot-yellow" />
             <span className="dot dot-green" />
           </div>
-          <span className="mockup-title">vm-intelligence // live-sync</span>
+          <span className="mockup-title">vm-intelligence // sync</span>
           <span className="mockup-status-tag">
-            <span className="pulse-circle green" /> SHEETS CONECTADO
+            <span className="pulse-circle green" /> GITHUB ACTIONS
           </span>
         </div>
 
         <div className="mockup-body">
           <div className="mockup-kpis">
             <div className="mockup-kpi">
-              <span className="kpi-label">FATURAMENTO TOTAL</span>
-              <span className="kpi-val">R$ 28.450</span>
-              <span className="kpi-trend">+24.2%</span>
+              <span className="kpi-label">ÁREAS</span>
+              <span className="kpi-val">6 painéis</span>
+              <span className="kpi-trend">FINANÇAS · METAS</span>
             </div>
             <div className="mockup-kpi">
-              <span className="kpi-label">PROJETOS ATIVOS</span>
-              <span className="kpi-val">5 EM EXECUÇÃO</span>
-              <span className="kpi-trend neutral">NO PRAZO</span>
+              <span className="kpi-label">FONTE DE DADOS</span>
+              <span className="kpi-val">Sheets</span>
+              <span className="kpi-trend neutral">SÓ AGREGADOS</span>
             </div>
           </div>
 
@@ -41,46 +74,7 @@ export default function ProjectMockup({ slug }) {
     );
   }
 
-  if (slug === 'la-marmitaria-fit') {
-    return (
-      <div className="mockup-container mockup-fit">
-        <div className="mockup-topbar">
-          <div className="mockup-dots">
-            <span className="dot" />
-            <span className="dot" />
-            <span className="dot" />
-          </div>
-          <span className="mockup-title">LA MARMITARIA FIT // E-COMMERCE</span>
-          <span className="mockup-status-tag">
-            <span className="pulse-circle emerald" /> CARDÁPIO ATIVO
-          </span>
-        </div>
-
-        <div className="mockup-body fit-body">
-          <div className="fit-badge">NUTRIÇÃO ESPORTIVA & DIETA</div>
-          <h4 className="fit-heading">Refeições Saudáveis Congeladas</h4>
-          
-          <div className="fit-cards-mini">
-            <div className="fit-card-row">
-              <span className="fit-item-name">Frango & Purê de Mandioquinha</span>
-              <span className="fit-item-macro">42g Prot · 380 kcal</span>
-            </div>
-            <div className="fit-card-row">
-              <span className="fit-item-name">Patinho Extra Magro c/ Legumes</span>
-              <span className="fit-item-macro">40g Prot · 350 kcal</span>
-            </div>
-          </div>
-
-          <div className="fit-footer">
-            <span className="fit-delivery">Entrega Expressa Congelada</span>
-            <span className="fit-order-btn">Pedir Marmitas Fit →</span>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  if (slug === 'odontologia' || slug === 'dental') {
+  if (slug === 'odontologia') {
     return (
       <div className="mockup-container mockup-healthcare">
         <div className="mockup-topbar">
@@ -89,9 +83,9 @@ export default function ProjectMockup({ slug }) {
             <span className="dot" />
             <span className="dot" />
           </div>
-          <span className="mockup-title">ODONTOLOGIA ESTÉTICA 3D</span>
+          <span className="mockup-title">ODONTOLOGIA // SITE INSTITUCIONAL</span>
           <span className="mockup-status-tag">
-            <span className="pulse-circle cyan" /> WEBGL ATIVO
+            <span className="pulse-circle cyan" /> RESPONSIVO
           </span>
         </div>
 
@@ -105,15 +99,15 @@ export default function ProjectMockup({ slug }) {
             </svg>
           </div>
           <div className="dental-info">
-            <span className="dental-stat">PRECISÃO CLÍNICA</span>
-            <p>Simulação interativa antes e depois com mapeamento estético.</p>
+            <span className="dental-stat">PRECISÃO E CUIDADO</span>
+            <p>Tratamentos com filtros, galeria de casos e fundo animado.</p>
           </div>
         </div>
       </div>
     );
   }
 
-  // Gueto Burger
+  // Popeyes · conceito pessoal
   return (
     <div className="mockup-container mockup-street">
       <div className="mockup-topbar">
@@ -122,16 +116,16 @@ export default function ProjectMockup({ slug }) {
           <span className="dot" />
           <span className="dot" />
         </div>
-        <span className="mockup-title">GUETO SMASH & STREET BURGER</span>
-        <span className="mockup-status-tag">PEDIDOS ABERTOS</span>
+        <span className="mockup-title">CONCEITO EDITORIAL // WEBGL</span>
+        <span className="mockup-status-tag">NÃO OFICIAL</span>
       </div>
 
       <div className="mockup-body street-body">
-        <div className="street-sticker">STREET FOOD · SABOR AUTÊNTICO</div>
-        <div className="street-brand">GUETO // 04</div>
+        <div className="street-sticker">CONCEITO PESSOAL · DIREÇÃO DE ARTE</div>
+        <div className="street-brand">POPEYES</div>
         <div className="street-footer">
-          <span>EXPERIÊNCIA DE ALTA CONVERSÃO</span>
-          <span className="order-pill">FAZER PEDIDO</span>
+          <span>SCROLL CINEMATOGRÁFICO</span>
+          <span className="order-pill">VER CONCEITO</span>
         </div>
       </div>
     </div>

@@ -13,10 +13,10 @@ export default function Contact() {
 
   return (
     <section id="contact" className="section contact">
-      <p className="eyebrow">INITIATE CONTACT</p>
+      <p className="eyebrow">CONTATO</p>
       <h2>
         <SplitText
-          text="HAVE A PROJECT IN MIND? LET'S SHAPE IT."
+          text="VAMOS CONVERSAR?"
           tag="span"
           effect="rise"
           splitType="words"
@@ -28,14 +28,15 @@ export default function Contact() {
         />
       </h2>
       <p>
-        Open for bespoke web development, design system implementation, and contract collaborations. Let's discuss scope, goals, and timelines.
+        Quer trocar uma ideia sobre um projeto, uma oportunidade ou tecnologia? Me chame por e-mail ou pelo LinkedIn.
       </p>
       <div className="hero-actions">
-        <a className="button primary" href={`mailto:${site.email}`}>Send an Email</a>
+        <a className="button primary" href={`mailto:${site.email}`}>Enviar e-mail</a>
         <button type="button" className="button button-copy" onClick={copyEmail}>
-          {copied ? '✓ Copied to Clipboard!' : 'Copy Email Address'}
+          {copied ? '✓ E-mail copiado!' : 'Copiar e-mail'}
         </button>
-        <a className="button button-phone" href={site.phoneHref}>Let's build something together</a>
+        <a className="button" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a className="button" href={site.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </section>
   );

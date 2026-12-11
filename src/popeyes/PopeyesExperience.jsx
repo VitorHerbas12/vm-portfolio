@@ -26,6 +26,13 @@ gsap.registerPlugin(ScrollTrigger);
  */
 export default function PopeyesExperience() {
   useEffect(() => {
+    // Título da aba deixa claro que é um conceito dentro do portfólio
+    const tituloAnterior = document.title;
+    document.title = 'Conceito Popeyes (não oficial) · Portfólio Vitor Herbas';
+    return () => { document.title = tituloAnterior; };
+  }, []);
+
+  useEffect(() => {
     // Garante que o topo seja carregado limpo
     window.scrollTo(0, 0);
 
@@ -75,12 +82,12 @@ export default function PopeyesExperience() {
       {/* 08 — ENCERRAMENTO (FOOTER) */}
       <Footer />
 
-      {/* Switcher Discreto para Navegação entre Popeyes Brasil e Portfólio VM */}
+      {/* Aviso fixo: conceito pessoal, não oficial, com volta ao portfólio */}
       <div className="pop-portfolio-switch-bar">
-        <span>POPEYES® PROTOTYPE</span>
+        <span>CONCEITO PESSOAL · NÃO OFICIAL</span>
         <span style={{ opacity: 0.35 }}>|</span>
-        <Link to="/portfolio" className="pop-switch-link pop-interactive">
-          Ver Portfólio de Vitor
+        <Link to="/" className="pop-switch-link pop-interactive">
+          ← Voltar ao portfólio
         </Link>
       </div>
     </div>

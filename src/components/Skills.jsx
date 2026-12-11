@@ -10,7 +10,7 @@ import {
   VercelLogo,
   FigmaLogo,
   BlenderLogo,
-  ThreeLogo,
+  PythonLogo,
   ArrowUpRight
 } from './ui/Icons';
 
@@ -24,17 +24,17 @@ const iconMap = {
   vercel: <VercelLogo />,
   figma: <FigmaLogo />,
   blender: <BlenderLogo />,
-  three: <ThreeLogo />
+  python: <PythonLogo />
 };
 
 export default function Skills() {
   return (
     <section id="skills" className="tech-stack-section">
-      {/* Ambient background glow & waves */}
+      {/* Brilho de fundo */}
       <div className="tech-ambient-glow" aria-hidden="true" />
 
       <div className="tech-container">
-        {/* Header matching the reference image */}
+        {/* Cabeçalho */}
         <div className="tech-header">
           <div className="tech-header-left">
             <div className="tech-badge">
@@ -51,12 +51,12 @@ export default function Skills() {
           </div>
 
           <div className="tech-header-right">
-            <span className="tech-portfolio-tag">/ PORTFOLIO</span>
+            <span className="tech-portfolio-tag">/ PORTFÓLIO</span>
             <span className="tech-author-tag">VITOR HERBAS</span>
           </div>
         </div>
 
-        {/* 10 Cards Grid */}
+        {/* Grade de cards */}
         <div className="tech-grid">
           {techStack.map((item, index) => (
             <motion.div
