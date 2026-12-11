@@ -15,7 +15,7 @@ export const projects = [
     description: 'Painel de finanças, metas, estudos e tarefas, com gráficos e tema claro e escuro. Os dados vêm de uma planilha privada do Google Sheets, lida por um script em Python no GitHub Actions; a versão pública usa dados de demonstração para não expor nada pessoal.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Python', 'GitHub Actions', 'Google Sheets'],
     liveUrl: 'https://vm-intelligence.vercel.app',
-    repoUrl: 'https://github.com/VitorHerbas12/vm-intelligence'
+    repoUrl: 'https://github.com/VitorHerbas12/pulso'
   },
   {
     slug: 'odontologia',
