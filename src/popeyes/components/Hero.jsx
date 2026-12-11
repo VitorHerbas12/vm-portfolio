@@ -104,7 +104,7 @@ export default function Hero() {
         <div style={{ pointerEvents: 'auto', width: '100%', height: '100%' }}>
           <Asset3DStage 
             stageLabel="SLOT 3D PRODUTO" 
-            subLabel="RESERVADO PARA ARQUIVO GLTF/GLB OFICIAL DO POPEYES"
+            subLabel="ESPAÇO RESERVADO PARA MODELO 3D (GLTF/GLB)"
           />
         </div>
       </div>

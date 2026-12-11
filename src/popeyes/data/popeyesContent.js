@@ -16,7 +16,7 @@ export const POPEYES_BRAND = {
   brazilArrival: '2018',
   operatorBrazil: 'ZAMP®',
   tagline: 'Sabor autêntico de Louisiana. Sem atalhos.',
-  shortStatement: 'O tempo é o nosso tempero.',
+  shortStatement: 'O tempo como tempero.',
   stats: [
     { label: 'Marinada', value: '12h' },
     { label: 'Origem', value: '1972' },
@@ -112,41 +112,39 @@ export const PRODUCT_INTERACTION_CONTENT = {
 };
 
 export const NEWS_LAUNCH = {
-  tag: 'LANÇAMENTO EXCLUSIVO',
+  tag: 'DESTAQUE ILUSTRATIVO',
   title: 'THE CHICKEN SANDWICH',
   subtitle: 'O clássico mundial em sua versão mais apurada.',
   description: 'Filé de peito de frango marinado por 12 horas em temperos cajun, empanado à mão, servido em pão brioche amanteigado com picles cortados em fatias grossas e maionese picante artesanal.',
   specs: [
     { label: 'Pão', value: 'Brioche amanteigado tostado' },
-    { label: 'Proteína', value: 'Peito de frango 100% fresco' },
+    { label: 'Proteína', value: 'Peito de frango' },
     { label: 'Marinada', value: '12 horas com pimenta cajun' },
     { label: 'Molho', value: 'Maionese picante ou clássica' },
   ],
   image: 'https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=2000&q=90',
-  cta: 'Conferir no Restaurante',
+  cta: 'Continuar explorando',
 };
 
 export const ZAMP_CONTENT = {
   kicker: 'ESTRUTURA & PARCERIA',
   headline: 'POPEYES × ZAMP',
   subheadline: 'Operação nacional com padrão internacional.',
-  body: 'A ZAMP® é a responsável pela gestão e desenvolvimento da marca Popeyes no território brasileiro. Com governança sólida e foco em hospitalidade, a companhia preserva cada aspecto da herança de New Orleans em todas as unidades abertas pelo país.',
-  corporateQuote: '“Nenhum atalho na marinada. Nenhum compromisso no empanamento.”',
+  body: 'A ZAMP® é a empresa que opera a marca Popeyes no Brasil. Esta seção do conceito estuda como apresentar essa parceria de forma editorial, com tipografia cruzando a fotografia.',
+  corporateQuote: 'Paciência na marinada, cuidado no empanamento.',
   image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85',
   stats: [
     { label: 'Presença', value: 'Brasil' },
-    { label: 'Operador Oficial', value: 'ZAMP S.A.' },
-    { label: 'Padrão Global', value: '100% Auditado' },
+    { label: 'Operação', value: 'ZAMP®' },
   ],
 };
 
 export const FINAL_CONTENT = {
-  kicker: 'EXPERIÊNCIA POPEYES',
+  kicker: 'FIM DO CONCEITO',
   headline: 'Sabor que não tem pressa.',
-  subtext: 'Visite uma de nossas unidades ou faça o pedido pelos nossos canais oficiais de entrega.',
-  primaryCta: 'Pedir pelo Delivery',
-  secondaryCta: 'Encontrar um Restaurante',
-  appCta: 'Conheça o App Oficial',
+  subtext: 'Este foi um estudo pessoal de direção de arte e interação. Obrigado por explorar!',
+  primaryCta: 'Voltar ao portfólio',
+  secondaryCta: 'Sobre este conceito',
 };
 
 export const FOOTER_CONTENT = {
@@ -157,7 +155,5 @@ export const FOOTER_CONTENT = {
     { label: 'História', href: '#historia' },
     { label: 'Novidade', href: '#novidade' },
     { label: 'Popeyes + ZAMP', href: '#zamp' },
-    { label: 'Restaurantes', href: '#final' },
-    { label: 'Nutrição & Alergênicos', href: '#final' },
   ],
 };

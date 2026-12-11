@@ -173,7 +173,7 @@ export default function ZampSection() {
                 borderRadius: '6px',
                 border: '1px solid var(--pop-border)',
               }}>
-                SLOT: FOTOGRAFIA DE RESTAURANTE REAL
+                IMAGEM ILUSTRATIVA
               </div>
 
               <div style={{

@@ -1,4 +1,5 @@
 import { useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Asset3DStage from './Asset3DStage';
@@ -104,7 +105,7 @@ export default function FinalExperience() {
       }}>
         <Asset3DStage 
           stageLabel="CENA FINAL · ASSET HERO"
-          subLabel="ENQUADRAMENTO PRINCIPAL PARA O ARQUIVO 3D DO CLIENTE"
+          subLabel="ESPAÇO RESERVADO PARA MODELO 3D (GLTF/GLB)"
           interactive={true}
           scale={1.15}
         />
@@ -123,33 +124,16 @@ export default function FinalExperience() {
           zIndex: 15,
         }}
       >
-        <a 
-          href="https://delivery.popeyesbrasil.com.br" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          className="pop-btn-primary pop-interactive"
-        >
+        <Link to="/" className="pop-btn-primary pop-interactive">
           <span>{FINAL_CONTENT.primaryCta}</span>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M5 12h14M12 5l7 7-7 7"/>
           </svg>
-        </a>
+        </Link>
 
-        <a 
-          href="#lojas" 
-          onClick={(e) => { e.preventDefault(); alert('Em breve: localizador de restaurantes Popeyes Brasil.'); }}
-          className="pop-btn-ghost pop-interactive"
-        >
+        <Link to="/projects/popeyes-conceito" className="pop-btn-ghost pop-interactive">
           <span>{FINAL_CONTENT.secondaryCta}</span>
-        </a>
-
-        <a 
-          href="#app" 
-          onClick={(e) => { e.preventDefault(); alert('Em breve: aplicativo Popeyes Brasil.'); }}
-          className="pop-btn-ghost pop-interactive"
-        >
-          <span>{FINAL_CONTENT.appCta}</span>
-        </a>
+        </Link>
       </div>
     </section>
   );

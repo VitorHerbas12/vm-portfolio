@@ -96,7 +96,7 @@ export default function ProductExperience() {
           </h2>
 
           <p className="pop-body-editorial" style={{ marginTop: '1.5rem', fontSize: '1.1rem' }}>
-            Não aceleramos o processo com aditivos ou prensas industriais. O método Popeyes foi desenhado para respeitar o tempo que o tempero leva para chegar ao osso.
+            Nesta seção do conceito, a rolagem conta o preparo passo a passo: marinada, empanamento e fritura, cada etapa no seu tempo.
           </p>
         </div>
 

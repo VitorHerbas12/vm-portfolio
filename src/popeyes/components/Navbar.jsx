@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 /**
  * Navbar — Popeyes Brasil
@@ -71,14 +72,10 @@ export default function Navbar() {
       </nav>
 
       {/* CTA Discreto */}
-      <a 
-        href="#final" 
-        onClick={scrollTo('final')} 
-        className="pop-nav-cta pop-interactive"
-      >
+      <Link to="/" className="pop-nav-cta pop-interactive">
         <span className="pop-badge-dot" style={{ width: 5, height: 5 }} />
-        <span>Peça Agora</span>
-      </a>
+        <span>Portfólio</span>
+      </Link>
     </header>
   );
 }
